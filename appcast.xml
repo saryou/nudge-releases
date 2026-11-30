@@ -6,6 +6,13 @@
     <description>Most recent Nudge updates</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.4</title>
+      <description><![CDATA[<h2>Nudge v0.1.4</h2><p><a href="https://github.com/saryou/nudge-releases/releases/tag/v0.1.4">Release notes on GitHub</a></p>]]></description>
+      <pubDate>Mon, 30 Nov 2026 05:43:11 +0000</pubDate>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/saryou/nudge-releases/releases/download/v0.1.4/nudge-v0.1.4.dmg" sparkle:version="202611300541" sparkle:shortVersionString="0.1.4" type="application/octet-stream" sparkle:edSignature="l4fPuCA2mXv4XbnC/jGqxoTlkXUgGyZ1Drv1CzI4mc03bkIrtohRwqm9ZXUCpJ4RUqkX4oQF130RdqmjbvkfCg==" length="1447654" />
+    </item>
+    <item>
       <title>Version 0.1.3</title>
       <description><![CDATA[<h2>Nudge v0.1.3</h2><p><a href="https://github.com/saryou/nudge-releases/releases/tag/v0.1.3">Release notes on GitHub</a></p>]]></description>
       <pubDate>Mon, 29 Jun 2026 09:35:51 +0000</pubDate>
